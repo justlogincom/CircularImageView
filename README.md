@@ -136,3 +136,7 @@ LICENCE
 -----
 
 CircularImageView by [Lopez Mikhael](http://mikhaellopez.com/) is licensed under a [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0).
+
+## CI/CD
+
+- **AI PR review** — runs automatically on PRs targeting `master`, posts a Claude-powered review comment
